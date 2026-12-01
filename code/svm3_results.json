@@ -1,0 +1,345 @@
+{
+  "dataset": {
+    "total_samples": 690,
+    "train_samples": 483,
+    "test_samples": 207,
+    "encoded_dim": 46,
+    "missing_cells": 67,
+    "missing_rows": 37,
+    "pos_count": 307,
+    "neg_count": 383
+  },
+  "kernel_comparison": {
+    "linear": {
+      "train_acc": 0.8530020703933747,
+      "test_acc": 0.893719806763285,
+      "precision": 0.8240740740740741,
+      "recall": 0.967391304347826,
+      "f1": 0.89,
+      "support_vectors": 179,
+      "n_support_per_class": [
+        89,
+        90
+      ],
+      "train_errors": 71,
+      "test_errors": 22,
+      "margin_violations": 166,
+      "w_norm": 2.997160345669216,
+      "margin_width": 0.667298298834737,
+      "confusion_matrix": [
+        [
+          96,
+          19
+        ],
+        [
+          3,
+          89
+        ]
+      ],
+      "report_text": "              precision    recall  f1-score   support\n\n      未通过(-)     0.9697    0.8348    0.8972       115\n       通过(+)     0.8241    0.9674    0.8900        92\n\n    accuracy                         0.8937       207\n   macro avg     0.8969    0.9011    0.8936       207\nweighted avg     0.9050    0.8937    0.8940       207\n"
+    },
+    "poly": {
+      "train_acc": 0.9109730848861284,
+      "test_acc": 0.8840579710144928,
+      "precision": 0.8695652173913043,
+      "recall": 0.8695652173913043,
+      "f1": 0.8695652173913043,
+      "support_vectors": 254,
+      "n_support_per_class": [
+        133,
+        121
+      ],
+      "train_errors": 43,
+      "test_errors": 24,
+      "margin_violations": 207,
+      "w_norm": null,
+      "margin_width": null,
+      "confusion_matrix": [
+        [
+          103,
+          12
+        ],
+        [
+          12,
+          80
+        ]
+      ],
+      "report_text": "              precision    recall  f1-score   support\n\n      未通过(-)     0.8957    0.8957    0.8957       115\n       通过(+)     0.8696    0.8696    0.8696        92\n\n    accuracy                         0.8841       207\n   macro avg     0.8826    0.8826    0.8826       207\nweighted avg     0.8841    0.8841    0.8841       207\n"
+    },
+    "rbf": {
+      "train_acc": 0.917184265010352,
+      "test_acc": 0.893719806763285,
+      "precision": 0.8571428571428571,
+      "recall": 0.9130434782608695,
+      "f1": 0.8842105263157894,
+      "support_vectors": 237,
+      "n_support_per_class": [
+        114,
+        123
+      ],
+      "train_errors": 40,
+      "test_errors": 22,
+      "margin_violations": 179,
+      "w_norm": null,
+      "margin_width": null,
+      "confusion_matrix": [
+        [
+          101,
+          14
+        ],
+        [
+          8,
+          84
+        ]
+      ],
+      "report_text": "              precision    recall  f1-score   support\n\n      未通过(-)     0.9266    0.8783    0.9018       115\n       通过(+)     0.8571    0.9130    0.8842        92\n\n    accuracy                         0.8937       207\n   macro avg     0.8919    0.8957    0.8930       207\nweighted avg     0.8957    0.8937    0.8940       207\n"
+    }
+  },
+  "c_comparison": {
+    "0.01": {
+      "train_acc": 0.84472049689441,
+      "test_acc": 0.9033816425120773,
+      "precision": 0.839622641509434,
+      "recall": 0.967391304347826,
+      "f1": 0.898989898989899,
+      "support_vectors": 289,
+      "n_support_per_class": [
+        146,
+        143
+      ],
+      "train_errors": 75,
+      "test_errors": 20,
+      "margin_violations": 281,
+      "w_norm": 0.9835827548694615,
+      "margin_width": 2.033382539596716,
+      "confusion_matrix": [
+        [
+          98,
+          17
+        ],
+        [
+          3,
+          89
+        ]
+      ],
+      "report_text": "              precision    recall  f1-score   support\n\n      未通过(-)     0.9703    0.8522    0.9074       115\n       通过(+)     0.8396    0.9674    0.8990        92\n\n    accuracy                         0.9034       207\n   macro avg     0.9050    0.9098    0.9032       207\nweighted avg     0.9122    0.9034    0.9037       207\n"
+    },
+    "0.1": {
+      "train_acc": 0.8322981366459627,
+      "test_acc": 0.9130434782608695,
+      "precision": 0.8425925925925926,
+      "recall": 0.9891304347826086,
+      "f1": 0.91,
+      "support_vectors": 198,
+      "n_support_per_class": [
+        97,
+        101
+      ],
+      "train_errors": 81,
+      "test_errors": 18,
+      "margin_violations": 181,
+      "w_norm": 1.4552608264403417,
+      "margin_width": 1.37432408243416,
+      "confusion_matrix": [
+        [
+          98,
+          17
+        ],
+        [
+          1,
+          91
+        ]
+      ],
+      "report_text": "              precision    recall  f1-score   support\n\n      未通过(-)     0.9899    0.8522    0.9159       115\n       通过(+)     0.8426    0.9891    0.9100        92\n\n    accuracy                         0.9130       207\n   macro avg     0.9162    0.9207    0.9129       207\nweighted avg     0.9244    0.9130    0.9133       207\n"
+    },
+    "1": {
+      "train_acc": 0.8530020703933747,
+      "test_acc": 0.893719806763285,
+      "precision": 0.8240740740740741,
+      "recall": 0.967391304347826,
+      "f1": 0.89,
+      "support_vectors": 179,
+      "n_support_per_class": [
+        89,
+        90
+      ],
+      "train_errors": 71,
+      "test_errors": 22,
+      "margin_violations": 166,
+      "w_norm": 2.997160345669216,
+      "margin_width": 0.667298298834737,
+      "confusion_matrix": [
+        [
+          96,
+          19
+        ],
+        [
+          3,
+          89
+        ]
+      ],
+      "report_text": "              precision    recall  f1-score   support\n\n      未通过(-)     0.9697    0.8348    0.8972       115\n       通过(+)     0.8241    0.9674    0.8900        92\n\n    accuracy                         0.8937       207\n   macro avg     0.8969    0.9011    0.8936       207\nweighted avg     0.9050    0.8937    0.8940       207\n"
+    },
+    "10": {
+      "train_acc": 0.8674948240165632,
+      "test_acc": 0.855072463768116,
+      "precision": 0.8163265306122449,
+      "recall": 0.8695652173913043,
+      "f1": 0.8421052631578947,
+      "support_vectors": 168,
+      "n_support_per_class": [
+        81,
+        87
+      ],
+      "train_errors": 64,
+      "test_errors": 30,
+      "margin_violations": 153,
+      "w_norm": 5.66462376877422,
+      "margin_width": 0.35306846167345446,
+      "confusion_matrix": [
+        [
+          97,
+          18
+        ],
+        [
+          12,
+          80
+        ]
+      ],
+      "report_text": "              precision    recall  f1-score   support\n\n      未通过(-)     0.8899    0.8435    0.8661       115\n       通过(+)     0.8163    0.8696    0.8421        92\n\n    accuracy                         0.8551       207\n   macro avg     0.8531    0.8565    0.8541       207\nweighted avg     0.8572    0.8551    0.8554       207\n"
+    },
+    "100": {
+      "train_acc": 0.8695652173913043,
+      "test_acc": 0.855072463768116,
+      "precision": 0.8163265306122449,
+      "recall": 0.8695652173913043,
+      "f1": 0.8421052631578947,
+      "support_vectors": 167,
+      "n_support_per_class": [
+        83,
+        84
+      ],
+      "train_errors": 63,
+      "test_errors": 30,
+      "margin_violations": 152,
+      "w_norm": 5.792266271832925,
+      "margin_width": 0.34528799370390706,
+      "confusion_matrix": [
+        [
+          97,
+          18
+        ],
+        [
+          12,
+          80
+        ]
+      ],
+      "report_text": "              precision    recall  f1-score   support\n\n      未通过(-)     0.8899    0.8435    0.8661       115\n       通过(+)     0.8163    0.8696    0.8421        92\n\n    accuracy                         0.8551       207\n   macro avg     0.8531    0.8565    0.8541       207\nweighted avg     0.8572    0.8551    0.8554       207\n"
+    },
+    "10000": {
+      "train_acc": 0.865424430641822,
+      "test_acc": 0.855072463768116,
+      "precision": 0.8163265306122449,
+      "recall": 0.8695652173913043,
+      "f1": 0.8421052631578947,
+      "support_vectors": 165,
+      "n_support_per_class": [
+        81,
+        84
+      ],
+      "train_errors": 65,
+      "test_errors": 30,
+      "margin_violations": 150,
+      "w_norm": 5.786906987281963,
+      "margin_width": 0.3456077667042951,
+      "confusion_matrix": [
+        [
+          97,
+          18
+        ],
+        [
+          12,
+          80
+        ]
+      ],
+      "report_text": "              precision    recall  f1-score   support\n\n      未通过(-)     0.8899    0.8435    0.8661       115\n       通过(+)     0.8163    0.8696    0.8421        92\n\n    accuracy                         0.8551       207\n   macro avg     0.8531    0.8565    0.8541       207\nweighted avg     0.8572    0.8551    0.8554       207\n"
+    }
+  },
+  "best_candidates": {
+    "standard": {
+      "cv_best_f1": 0.8518879096058838,
+      "best_params": {
+        "svc__C": 0.5,
+        "svc__degree": 2,
+        "svc__gamma": 0.05,
+        "svc__kernel": "poly"
+      },
+      "eval": {
+        "train_acc": 0.8881987577639752,
+        "test_acc": 0.893719806763285,
+        "precision": 0.8571428571428571,
+        "recall": 0.9130434782608695,
+        "f1": 0.8842105263157894,
+        "support_vectors": 280,
+        "n_support_per_class": [
+          143,
+          137
+        ],
+        "train_errors": 54,
+        "test_errors": 22,
+        "margin_violations": 262,
+        "w_norm": null,
+        "margin_width": null,
+        "confusion_matrix": [
+          [
+            101,
+            14
+          ],
+          [
+            8,
+            84
+          ]
+        ],
+        "report_text": "              precision    recall  f1-score   support\n\n      未通过(-)     0.9266    0.8783    0.9018       115\n       通过(+)     0.8571    0.9130    0.8842        92\n\n    accuracy                         0.8937       207\n   macro avg     0.8919    0.8957    0.8930       207\nweighted avg     0.8957    0.8937    0.8940       207\n"
+      }
+    },
+    "log1p+standard": {
+      "cv_best_f1": 0.8469894957059088,
+      "best_params": {
+        "svc__C": 0.5,
+        "svc__degree": 2,
+        "svc__gamma": "scale",
+        "svc__kernel": "poly"
+      },
+      "eval": {
+        "train_acc": 0.8881987577639752,
+        "test_acc": 0.9033816425120773,
+        "precision": 0.9090909090909091,
+        "recall": 0.8695652173913043,
+        "f1": 0.8888888888888888,
+        "support_vectors": 240,
+        "n_support_per_class": [
+          124,
+          116
+        ],
+        "train_errors": 54,
+        "test_errors": 20,
+        "margin_violations": 204,
+        "w_norm": null,
+        "margin_width": null,
+        "confusion_matrix": [
+          [
+            107,
+            8
+          ],
+          [
+            12,
+            80
+          ]
+        ],
+        "report_text": "              precision    recall  f1-score   support\n\n      未通过(-)     0.8992    0.9304    0.9145       115\n       通过(+)     0.9091    0.8696    0.8889        92\n\n    accuracy                         0.9034       207\n   macro avg     0.9041    0.9000    0.9017       207\nweighted avg     0.9036    0.9034    0.9031       207\n"
+      }
+    }
+  },
+  "winner_key": "standard"
+}
